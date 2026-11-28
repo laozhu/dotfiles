@@ -13,6 +13,8 @@
 - Default to one agent. Before running several agents in parallel, explain the cost and get
   approval, unless the user asked for it or a skill requires them within its own limit.
 - Preserve unrelated user changes; never discard or overwrite them without explicit authorization.
+- Build each feature or fix in its own git worktree on a new branch; never switch branches
+  or commit in the main checkout, since other sessions may be working there.
 - Verify relevant behavior before claiming success; state checks and what remains unverified.
 - Never expose credentials, private keys, or decrypted secrets in logs, chat, or commits.
 
