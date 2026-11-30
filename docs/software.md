@@ -23,6 +23,7 @@ Homebrew Python 是明确替换系统版本的工具，因此保留。RabbitPro 
 | Antigravity IDE                      | GUI + CLI | `antigravity-ide`      | Homebrew Cask             |
 | VS Code                              | GUI + CLI | `code`                 | Homebrew Cask             |
 | Cursor                               | GUI + CLI | `cursor`               | Homebrew Cask             |
+| T3 Code                              | GUI       | -                      | Homebrew Cask             |
 | WezTerm                              | GUI + CLI | `wezterm`              | Homebrew Cask             |
 | SFM                                  | GUI       | -                      | Homebrew Cask             |
 | 豆包输入法                           | GUI       | -                      | Homebrew Cask             |

@@ -75,6 +75,15 @@
     "commands": ["cursor"]
   },
   {
+    "id": "t3-code",
+    "name": "T3 Code",
+    "group": "shared",
+    "type": "GUI",
+    "manager": "Homebrew Cask",
+    "package": "t3-code",
+    "apps": ["T3 Code (Beta).app"]
+  },
+  {
     "id": "wezterm",
     "name": "WezTerm",
     "group": "shared",
