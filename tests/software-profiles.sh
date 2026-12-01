@@ -33,6 +33,7 @@ for profile in home work; do
     (.brews | index("sing-box") == null) and
     (.javaRegistration | contains("/opt/homebrew/opt/openjdk/libexec/openjdk.jdk")) and
     (.paths | index("/opt/homebrew/opt/python/libexec/bin") != null) and
+    (.paths | index("/opt/homebrew/opt/libpq/bin") != null) and
     .pythonPreference == "system" and
     (.gradleProperties | contains("org.gradle.caching=true")) and
     (.gradleInit | contains("maven.aliyun.com/repository/gradle-plugin")) and

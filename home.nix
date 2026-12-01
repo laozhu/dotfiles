@@ -111,6 +111,8 @@ in
     "/opt/homebrew/opt/python/libexec/bin"
     "${javaPrefix}/bin"
     "/opt/homebrew/bin"
+    # libpq is keg-only; expose psql and friends without installing a PostgreSQL server.
+    "/opt/homebrew/opt/libpq/bin"
     "${config.home.profileDirectory}/bin"
     "/run/current-system/sw/bin"
     "$HOME/.local/bin"
@@ -179,7 +181,7 @@ in
       bindkey '^f' autosuggest-accept
       ${githubZsh}
       # Apply after macOS path_helper and Home Manager's Nix profile setup.
-      export PATH="/opt/homebrew/opt/python/libexec/bin:${javaPrefix}/bin:/opt/homebrew/bin:$PATH"
+      export PATH="/opt/homebrew/opt/python/libexec/bin:${javaPrefix}/bin:/opt/homebrew/bin:/opt/homebrew/opt/libpq/bin:$PATH"
 
       if [[ "''${TERM_PROGRAM:-}" == "Orca" ]]; then
         export TERM=xterm-256color

@@ -340,6 +340,15 @@
     "commands": ["openssl"]
   },
   {
+    "id": "libpq",
+    "name": "libpq",
+    "group": "shared",
+    "type": "CLI",
+    "manager": "Homebrew",
+    "package": "libpq",
+    "commands": ["/opt/homebrew/opt/libpq/bin/psql", "/opt/homebrew/opt/libpq/bin/pg_dump"]
+  },
+  {
     "id": "vale",
     "name": "Vale",
     "group": "shared",
