@@ -66,13 +66,13 @@
   },
   {
     "id": "cursor",
-    "name": "Cursor",
+    "name": "Grok Build",
     "group": "shared",
     "type": "GUI + CLI",
     "manager": "Homebrew Cask",
-    "package": "cursor",
-    "apps": ["Cursor.app"],
-    "commands": ["cursor"]
+    "package": "grok-build-app",
+    "apps": ["Grok Build.app"],
+    "commands": ["cursor", "grok-build"]
   },
   {
     "id": "t3-code",

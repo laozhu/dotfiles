@@ -201,8 +201,8 @@ TUI `0.18.0` 已在当前 CLI `0.2.1-rc.5` 下重新验证，交互界面和账�
 
 bootstrap 和 rebuild 均在系统应用安装成功后，以当前用户执行 `scripts/sync-editors.sh`：
 
-- 将 `home/ide/settings.json` 写入 VS Code、Antigravity IDE 和 Cursor 的默认用户配置；
-  Cursor 额外用 `home/ide/cursor/settings.json` 覆盖其专属项。
+- 将 `home/ide/settings.json` 写入 VS Code、Antigravity IDE 和 Grok Build（原 Cursor）的默认用户配置；
+  Grok Build 继续使用 `Library/Application Support/Cursor`，并用 `home/ide/cursor/settings.json` 覆盖其专属项。
   内容不同时，先将原文件备份为旁边的 `settings.json.backup.*`；相同则跳过。
 - 从 `home/ide/extensions.json` 的 `recommendations` 安装共享插件，
   VS Code 和 Cursor 分别额外读取 `home/ide/vscode/extensions.json`、`home/ide/cursor/extensions.json`。

@@ -10,6 +10,9 @@ agy_cli="$(command -v antigravity-ide || true)"
 cursor_cli="$(command -v cursor || true)"
 code_cli="${code_cli:-/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code}"
 agy_cli="${agy_cli:-/Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide}"
+if [ -z "$cursor_cli" ] && [ -x "/Applications/Grok Build.app/Contents/Resources/app/bin/code" ]; then
+  cursor_cli="/Applications/Grok Build.app/Contents/Resources/app/bin/code"
+fi
 cursor_cli="${cursor_cli:-/Applications/Cursor.app/Contents/Resources/app/bin/cursor}"
 for cli in "$code_cli" "$agy_cli" "$cursor_cli"; do
   if [ ! -x "$cli" ]; then
