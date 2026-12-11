@@ -33,6 +33,7 @@ tests=(
   shadowrocket-config.sh
   qr.sh
   serve-once.sh
+  heavy.sh
   render-sing-box-config.sh
   publish-sing-box-config.sh
 )
