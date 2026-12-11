@@ -51,7 +51,9 @@ fetch_while_shown() {
   prefix="$(sed -E 's/.*--route-prefix (\/[0-9a-f]+).*/\1/' <<<"$args")"
   url_base="http://127.0.0.1:$port"
   test "${#prefix}" = 33
-  curl --silent --noproxy '*' "$url_base$prefix/rules.conf" >"$serve_test_root/fetched"
+  # The process appears before it listens; serve-once shows the code only once it answers.
+  curl --silent --noproxy '*' --retry 30 --retry-connrefused --retry-delay 1 \
+    "$url_base$prefix/rules.conf" >"$serve_test_root/fetched"
   local path
   for path in "$prefix/" / /rules.conf; do
     curl --silent --noproxy '*' -o /dev/null -w '%{http_code}\n' "$url_base$path"
