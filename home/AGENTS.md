@@ -15,6 +15,12 @@
 - Preserve unrelated user changes; never discard or overwrite them without explicit authorization.
 - Build each feature or fix in its own git worktree on a new branch; never switch branches
   or commit in the main checkout, since other sessions may be working there.
+- Run resource-heavy commands through `heavy <command>`: full builds, whole-project test,
+  lint or typecheck runs, Gradle, Docker builds, installs. It queues on one machine-wide slot
+  until CPU, memory and disk have headroom. Run it in the background, since it may wait; never
+  bypass the queue or loosen its limits. Single-file checks and dev servers do not need it.
+  Before re-issuing a background command, check `ps` for one already running, and stop
+  watch-mode runners when done.
 - Verify relevant behavior before claiming success; state checks and what remains unverified.
 - Never expose credentials, private keys, or decrypted secrets in logs, chat, or commits.
 
