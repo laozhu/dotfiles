@@ -2,7 +2,6 @@
   lib,
   stdenvNoCC,
   fetchurl,
-  unzip,
   xz,
   makeWrapper,
   fd,
@@ -23,8 +22,7 @@ let
       dontUnpack = true;
       dontFixup = true; # Preserve upstream signatures and the complete release layout.
       nativeBuildInputs =
-        lib.optional (format == "zip") unzip
-        ++ lib.optional (format == "tar.xz") xz
+        lib.optional (format == "tar.xz") xz
         ++ lib.optional (name == "pi" || name == "proto") makeWrapper;
       installPhase = ''
         runHook preInstall
@@ -35,10 +33,6 @@ let
             ''
               cp "$src" "$release/${executable}"
               chmod +x "$release/${executable}"
-            ''
-          else if format == "zip" then
-            ''
-              unzip -q "$src" -d "$release"
             ''
           else
             ''
@@ -107,7 +101,6 @@ in
   proto = package "proto" "proto" "tar.xz";
   uv = package "uv" "uv" "tar";
   sing-box = package "sing-box" "sing-box" "tar";
-  bws = package "bws" "bws" "zip";
   herdr = package "herdr" "herdr" "raw";
   kimi-code = package "kimi-code" "kimi" "tar";
   ccometixline = package "ccometixline" "ccline" "tar";

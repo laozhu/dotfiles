@@ -16,7 +16,6 @@ versions="$(DOTFILES_BINARY_FLAKE="path:$repo_dir" nix eval --json --impure --ex
     proto = pkgs.proto.version;
     uv = atLeast "0.12.23" pkgs.uv.version;
     sing-box = atLeast "1.14.2" pkgs.sing-box.version;
-    bws = pkgs.bws.version;
     herdr = agents.herdr.version;
     kimi-code = agents.kimi-code.version;
     pi = agents.pi.version;
@@ -28,7 +27,7 @@ ccline_release="$(gh api repos/Haleclipse/CCometixLine/releases/latest)"
 ccline_version="$(jq -er 'select(.draft == false and .prerelease == false) | .tag_name | select(test("^v[0-9]+\\.[0-9]+\\.[0-9]+$")) | ltrimstr("v")' <<<"$ccline_release")"
 versions="$(jq --arg version "$ccline_version" '. + {ccometixline: $version}' <<<"$versions")"
 result='{}'
-for name in pnpm proto uv sing-box bws herdr kimi-code pi ccometixline; do
+for name in pnpm proto uv sing-box herdr kimi-code pi ccometixline; do
   version="$(jq -er --arg name "$name" '.[$name]' <<<"$versions")"
   case "$name" in
     ccometixline)
@@ -55,11 +54,6 @@ for name in pnpm proto uv sing-box bws herdr kimi-code pi ccometixline; do
       repo=SagerNet/sing-box
       tag="v$version"
       asset="sing-box-$version-darwin-arm64.tar.gz"
-      ;;
-    bws)
-      repo=bitwarden/sdk-sm
-      tag="bws-v$version"
-      asset="bws-aarch64-apple-darwin-$version.zip"
       ;;
     herdr)
       repo=herdrdev/herdr

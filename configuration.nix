@@ -37,7 +37,6 @@ in
           proto
           uv
           sing-box
-          bws
           herdr
           kimi-code
           pi
@@ -122,7 +121,6 @@ in
       "homebrew/core"
       "homebrew/cask"
       "stablyai/orca"
-      "antiburn/tap"
       "daipeihust/tap"
       "k1low/tap"
     ]

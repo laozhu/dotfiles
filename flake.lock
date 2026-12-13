@@ -1,21 +1,5 @@
 {
   "nodes": {
-    "antiburn-tap": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795808511,
-        "narHash": "sha256-olvdSCv4AnJVYHqMMklv+WfYyM93b1IGiD12iyYmlr0=",
-        "owner": "antiburn",
-        "repo": "homebrew-tap",
-        "rev": "41af86a049a53007d1186909bf90525d1f00b7ee",
-        "type": "github"
-      },
-      "original": {
-        "owner": "antiburn",
-        "repo": "homebrew-tap",
-        "type": "github"
-      }
-    },
     "atlassian-tap": {
       "flake": false,
       "locked": {
@@ -297,7 +281,6 @@
     },
     "root": {
       "inputs": {
-        "antiburn-tap": "antiburn-tap",
         "atlassian-tap": "atlassian-tap",
         "brew-src": "brew-src",
         "darwin": "darwin",

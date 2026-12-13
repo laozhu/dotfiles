@@ -35,15 +35,12 @@ Homebrew Python 是明确替换系统版本的工具，因此保留。RabbitPro 
 | 微信开发者工具                       | GUI + CLI | `cli`                   | Homebrew Cask             |
 | OrbStack / Docker / Compose / buildx | GUI + CLI | `orb` / `docker`        | Homebrew Cask             |
 | Orca                                 | GUI + CLI | `orca`                  | Homebrew Cask             |
-| antiburn                             | GUI       | -                       | Homebrew Cask             |
 | Codex CLI                            | CLI       | `codex`                 | Homebrew Cask             |
-| ngrok                                | CLI       | `ngrok`                 | Homebrew Cask             |
 | Python 3 / pip3                      | CLI       | `python3` / `pip3`      | Homebrew Formula          |
 | OpenJDK                              | CLI       | `java` / `javac`        | Homebrew Formula          |
 | Gradle                               | CLI       | `gradle`                | Homebrew Formula          |
 | OpenSSL                              | CLI       | `openssl`               | Homebrew Formula          |
 | libpq                                | CLI       | `psql` / `pg_dump`      | Homebrew Formula          |
-| Vale                                 | CLI       | `vale`                  | Homebrew Formula          |
 | im-select                            | CLI       | `im-select`             | Homebrew Formula          |
 | mo                                   | CLI       | `mo`                    | Homebrew Formula          |
 | ripgrep                              | CLI       | `rg`                    | Nix                       |
@@ -66,7 +63,6 @@ Homebrew Python 是明确替换系统版本的工具，因此保留。RabbitPro 
 | pnpm / pnpx                          | CLI       | `pnpm` / `pnpx`         | Nix                       |
 | Bun                                  | CLI       | `bun`                   | Nix                       |
 | uv / uvx                             | CLI       | `uv` / `uvx`            | Nix                       |
-| Bitwarden Secrets Manager            | CLI       | `bws`                   | Nix                       |
 | rustup / Rust / Cargo                | CLI       | `rustup`                | Nix                       |
 | proto                                | CLI       | `proto`                 | Nix                       |
 | Caddy                                | CLI       | `caddy`                 | Nix                       |
@@ -127,7 +123,7 @@ Homebrew Python 是明确替换系统版本的工具，因此保留。RabbitPro 
 - **Python / Java**：Python 3 使用 Homebrew 版本并优先于系统 Python；OpenJDK 使用 Homebrew
   默认版本，Gradle 使用对应的 `JAVA_HOME`。工作电脑额外安装 OpenJDK 21，并将其作为
   `java` 和 `JAVA_HOME` 的默认版本；两个 JDK 都注册到 `/usr/libexec/java_home`。Kotlin 由项目 Gradle 插件管理，不安装全局 `kotlinc`。
-- **官方二进制**：pnpm、proto、uv、bws、sing-box、Herdr、Kimi Code 和 Pi 由 Nix 管理固定版本的
+- **官方二进制**：pnpm、proto、uv、sing-box、Herdr、Kimi Code 和 Pi 由 Nix 管理固定版本的
   官方 macOS 二进制；版本和校验值见 [macos-binaries.json](../macos-binaries.json)。
 - **Logitech G HUB**：Homebrew 调用在线安装器，仍需联网下载软件主体。安装记录存在不代表应用安装成功；
   网络失败时见 [独立生成代理配置](sing-box.md#rebuild-被软件下载卡住时)。
