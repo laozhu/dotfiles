@@ -266,10 +266,6 @@ in
       org.gradle.caching=true
       org.gradle.daemon.idletimeout=900000
     '';
-    ".local/bin/heavy" = {
-      source = ./scripts/heavy.sh;
-      executable = true;
-    };
     ".gradle/init.d/aliyun-mirrors.gradle".source = ./home/.gradle/init.d/aliyun-mirrors.gradle;
     ".m2/settings.xml".source = ./home/.m2/settings.xml;
 
