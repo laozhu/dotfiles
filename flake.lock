@@ -363,6 +363,7 @@
       "original": {
         "owner": "temporalio",
         "repo": "homebrew-brew",
+        "rev": "6a00126ddd31e102dd5d9ee6016c97e39ab1d7d3",
         "type": "github"
       }
     }

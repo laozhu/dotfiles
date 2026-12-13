@@ -67,7 +67,8 @@
       flake = false;
     };
     temporal-tap = {
-      url = "github:temporalio/homebrew-brew";
+      # tcld 0.56.0 still references the 0.55.0 bottle. Unpin once upstream publishes a matching bottle.
+      url = "github:temporalio/homebrew-brew/6a00126ddd31e102dd5d9ee6016c97e39ab1d7d3";
       flake = false;
     };
     nordpass-tap = {
