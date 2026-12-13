@@ -187,15 +187,6 @@
     "apps": ["Orca.app"]
   },
   {
-    "id": "antiburn/tap/antiburn",
-    "name": "antiburn",
-    "group": "shared",
-    "type": "GUI",
-    "manager": "Homebrew Cask",
-    "package": "antiburn/tap/antiburn",
-    "apps": ["antiburn.app"]
-  },
-  {
     "id": "codex",
     "name": "Codex CLI",
     "group": "shared",
@@ -203,15 +194,6 @@
     "manager": "Homebrew Cask",
     "package": "codex",
     "commands": ["codex"]
-  },
-  {
-    "id": "ngrok",
-    "name": "ngrok",
-    "group": "shared",
-    "type": "CLI",
-    "manager": "Homebrew Cask",
-    "package": "ngrok",
-    "commands": ["ngrok"]
   },
   {
     "id": "slack",
@@ -347,15 +329,6 @@
     "manager": "Homebrew",
     "package": "libpq",
     "commands": ["/opt/homebrew/opt/libpq/bin/psql", "/opt/homebrew/opt/libpq/bin/pg_dump"]
-  },
-  {
-    "id": "vale",
-    "name": "Vale",
-    "group": "shared",
-    "type": "CLI",
-    "manager": "Homebrew",
-    "package": "vale",
-    "commands": ["vale"]
   },
   {
     "id": "daipeihust/tap/im-select",
@@ -648,15 +621,6 @@
     "manager": "Nix",
     "package": "uv",
     "commands": ["uv", "uvx"]
-  },
-  {
-    "id": "bws",
-    "name": "Bitwarden Secrets Manager",
-    "group": "shared",
-    "type": "CLI",
-    "manager": "Nix",
-    "package": "bws",
-    "commands": ["bws"]
   },
   {
     "id": "rustup",

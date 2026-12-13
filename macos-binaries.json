@@ -1,9 +1,4 @@
 {
-  "bws": {
-    "sha256": "9cb1c1c6e6164d83b2e339883ba02b4cbb37188ce9a484b1ce8249443163e066",
-    "url": "https://github.com/bitwarden/sdk-sm/releases/download/bws-v2.1.0/bws-aarch64-apple-darwin-2.1.0.zip",
-    "version": "2.1.0"
-  },
   "ccometixline": {
     "sha256": "2e42e3bc5c0a3e5fb10ec9bfade9398511443c75738acb94d545df530e4cc76d",
     "url": "https://github.com/Haleclipse/CCometixLine/releases/download/v2.0.1/ccline-macos-arm64.tar.gz",
