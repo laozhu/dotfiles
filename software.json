@@ -27,6 +27,15 @@
     "apps": ["Gemini.app"]
   },
   {
+    "id": "grok-bot",
+    "name": "Grok Bot",
+    "group": "shared",
+    "type": "GUI",
+    "manager": "Homebrew Cask",
+    "package": "grok-bot",
+    "apps": ["Grok Bot.app"]
+  },
+  {
     "id": "google-chrome",
     "name": "Google Chrome",
     "group": "shared",

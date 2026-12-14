@@ -19,6 +19,7 @@ Homebrew Python 是明确替换系统版本的工具，因此保留。RabbitPro 
 | Claude                               | GUI       | -                       | Homebrew Cask             |
 | DeepSeek Harness                     | GUI       | -                       | Homebrew Cask             |
 | Google Gemini                        | GUI       | -                       | Homebrew Cask             |
+| Grok Bot                             | GUI       | -                       | Homebrew Cask             |
 | Google Chrome                        | GUI       | -                       | Homebrew Cask             |
 | Antigravity IDE                      | GUI + CLI | `antigravity-ide`       | Homebrew Cask             |
 | VS Code                              | GUI + CLI | `code`                  | Homebrew Cask             |
