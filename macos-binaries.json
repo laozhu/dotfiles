@@ -10,9 +10,9 @@
     "version": "0.9.5"
   },
   "kimi-code": {
-    "sha256": "3c5d31938b702faf6744a9954faf5cb13fc1997c37a1b343733aa0f946ca33e4",
-    "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai%2Fkimi-code%402.10.0/kimi-code-darwin-arm64.tar.gz",
-    "version": "2.10.0"
+    "sha256": "07a0da0f57c05a50b0403b815d5c678c97a7e86ee7e32ccde07daca43c3d6b9a",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai%2Fkimi-code%402.10.1/kimi-code-darwin-arm64.tar.gz",
+    "version": "2.10.1"
   },
   "pi": {
     "sha256": "f62b267c3f5a47b5cf2c560f883b599f530be1729e5a33b4df4769e9b32b1f8f",
