@@ -15,6 +15,9 @@
 - Preserve unrelated user changes; never discard or overwrite them without explicit authorization.
 - Build each feature or fix in its own git worktree on a new branch; never switch branches
   or commit in the main checkout, since other sessions may be working there.
+  Unless the project names them its own way, name the branch `<type>/GH-<n>-<short-name>`
+  (type: feature, fix, refactor, docs, test, chore or prototype; leave out `GH-<n>-` without
+  an Issue) and the worktree directory the same, with `-` in place of `/`.
 - Keep heavy work light and avoid overlapping it across sessions. Prefer targeted tests,
   lint and typecheck of changed files over whole-project runs; run the full suite once,
   at the end. Before a full build, test, lint, typecheck, Gradle or Docker run, check `ps`
