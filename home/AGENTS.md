@@ -12,7 +12,8 @@
   Report unrelated issues separately; fix them only when small, safe, and within authorized scope.
 - Default to one agent. Before running several agents in parallel, explain the cost and get
   approval, unless the user asked for it or a skill requires them within its own limit.
-- Preserve unrelated user changes; never discard or overwrite them without explicit authorization.
+- Never discard, overwrite, stash or commit changes you did not make, including other sessions'
+  changes, without explicit permission.
 - Build each feature or fix in its own git worktree on a new branch; never switch branches
   or commit in the main checkout, since other sessions may be working there.
   Unless the project names them its own way, name the branch `<type>/GH-<n>-<short-name>`
@@ -24,8 +25,10 @@
   and load: if another session's heavy run is active, run targeted checks meanwhile and
   start the full run after it ends. Never start a duplicate of a run already in progress.
   Stop watch-mode runners and dev servers you started when done.
-- Verify relevant behavior before claiming success; state checks and what remains unverified.
-- Never expose credentials, private keys, or decrypted secrets in logs, chat, or commits.
+- Before claiming success, check the behavior you changed. Report what you ran, the result and
+  what you did not verify. Never report a failed or skipped check as a pass.
+- Never put credentials, private keys or decrypted secrets in logs, replies, commands, commits,
+  Issues or PRs. Use variable names instead. Report any leak at once so a person can revoke it.
 
 ## Maintaining this file
 
