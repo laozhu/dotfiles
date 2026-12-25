@@ -21,7 +21,7 @@ ln -s "$core" "$fixture/Library/Taps/homebrew/homebrew-core"
 HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1 HOMEBREW_NO_INSTALL_FROM_API=1 \
   HOMEBREW_CACHE="$fixture/cache" HOMEBREW_LOGS="$fixture/logs" \
   "$fixture/bin/brew" deps --tree openjdk gradle >"$fixture/dependencies" 2>"$fixture/errors" || {
-  cat "$fixture/errors" >&2
-  exit 1
-}
+    cat "$fixture/errors" >&2
+    exit 1
+  }
 grep -Fq harfbuzz "$fixture/dependencies"

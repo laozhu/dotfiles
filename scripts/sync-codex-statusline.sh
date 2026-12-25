@@ -15,9 +15,9 @@ export MANAGED_TUI
 # Fails on invalid local TOML, leaving the file untouched.
 yq -p toml -o toml '.tui = ((.tui // {}) * env(MANAGED_TUI))' "$source_file" \
   >"$temporary" 2>/dev/null || {
-  printf 'Cannot parse Codex config: %s\n' "$source_file" >&2
-  exit 1
-}
+    printf 'Cannot parse Codex config: %s\n' "$source_file" >&2
+    exit 1
+  }
 chmod 0600 "$temporary"
 if [ -f "$config" ] && cmp -s "$config" "$temporary"; then exit 0; fi
 # Keep one rolling backup next to the local file.
