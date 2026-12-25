@@ -10,14 +10,14 @@
     "version": "0.9.5"
   },
   "kimi-code": {
-    "sha256": "07a0da0f57c05a50b0403b815d5c678c97a7e86ee7e32ccde07daca43c3d6b9a",
-    "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai%2Fkimi-code%402.10.1/kimi-code-darwin-arm64.tar.gz",
-    "version": "2.10.1"
+    "sha256": "bd326c8ebbb84f699dc33fd53878495e37c1a266970f4680c41c9cff9c32e25b",
+    "url": "https://github.com/MoonshotAI/kimi-code/releases/download/%40moonshot-ai%2Fkimi-code%402.11.0/kimi-code-darwin-arm64.tar.gz",
+    "version": "2.11.0"
   },
   "pi": {
-    "sha256": "f62b267c3f5a47b5cf2c560f883b599f530be1729e5a33b4df4769e9b32b1f8f",
-    "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-arm64.tar.gz",
-    "version": "1.10.0"
+    "sha256": "44628583b354ea6ed3652befc8fbedffdea637086cd845d2e10e8347f2436621",
+    "url": "https://github.com/earendil-works/pi/releases/download/v1.11.0/pi-darwin-arm64.tar.gz",
+    "version": "1.11.0"
   },
   "pnpm": {
     "sha256": "4dcea94654bc8f2189dfd591aea7af4adddd29243e4bfcc8d4c8b4289e7983ba",
