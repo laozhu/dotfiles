@@ -20,8 +20,9 @@
   (type: feature, fix, refactor, docs, test, chore or prototype; leave out `GH-<n>-` without
   an Issue) and the worktree directory the same, with `-` in place of `/`.
 - Keep heavy work light and avoid overlapping it across sessions. Prefer targeted tests,
-  lint and typecheck of changed files over whole-project runs; run the full suite once,
-  at the end. Before a full build, test, lint, typecheck, Gradle or Docker run, check `ps`
+  lint and typecheck of changed files over whole-project runs. At the end, run the project's
+  affected checks once, or the full suite if it has none; leave the full run after a merge
+  to CI. Before a full build, test, lint, typecheck, Gradle or Docker run, check `ps`
   and load: if another session's heavy run is active, run targeted checks meanwhile and
   start the full run after it ends. Never start a duplicate of a run already in progress.
   Stop watch-mode runners and dev servers you started when done.
