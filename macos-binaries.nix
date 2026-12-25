@@ -22,8 +22,7 @@ let
       dontUnpack = true;
       dontFixup = true; # Preserve upstream signatures and the complete release layout.
       nativeBuildInputs =
-        lib.optional (format == "tar.xz") xz
-        ++ lib.optional (name == "pi" || name == "proto") makeWrapper;
+        lib.optional (format == "tar.xz") xz ++ lib.optional (name == "pi" || name == "proto") makeWrapper;
       installPhase = ''
         runHook preInstall
         release="$out/libexec/${name}"
