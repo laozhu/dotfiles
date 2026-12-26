@@ -79,6 +79,7 @@ Homebrew Python 是明确替换系统版本的工具，因此保留。RabbitPro 
 | Antigravity CLI                      | CLI       | `agy`                   | Nix / llm-agents.nix      |
 | Git LFS                              | CLI       | `git-lfs`               | Nix / Home Manager        |
 | direnv                               | CLI       | `direnv`                | Nix / Home Manager        |
+| mise                                 | CLI       | `mise`                  | Nix / Home Manager        |
 | Starship                             | CLI       | `starship`              | Nix / Home Manager        |
 | Kotlin                               | CLI       | -                       | 项目 Gradle 插件          |
 

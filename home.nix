@@ -132,6 +132,10 @@ in
     enableZshIntegration = true;
     nix-direnv.enable = true;
   };
+  programs.mise = {
+    enable = true;
+    enableZshIntegration = true;
+  };
 
   fonts.fontconfig.enable = true;
   home.sessionVariables.EDITOR = "nvim";

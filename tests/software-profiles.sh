@@ -10,6 +10,8 @@ for profile in home work; do
       packages = map (x: x.pname or x.name) home.home.packages;
       lfs = home.programs.git.lfs.enable;
       direnv = home.programs.direnv.enable;
+      mise = home.programs.mise.enable;
+      miseZsh = home.programs.mise.enableZshIntegration;
       dshPlugins = home.home.activation.dshPlugins.data;
       javaHome = home.home.sessionVariables.JAVA_HOME;
       javaRegistration = c.system.activationScripts.postActivation.text;
@@ -27,7 +29,7 @@ for profile in home work; do
         ++ builtins.attrNames home.launchd.agents;
     }
   ' | jq -e --arg profile "$profile" '
-    .cleanup == "zap" and .lfs and .direnv and
+    .cleanup == "zap" and .lfs and .direnv and .mise and .miseZsh and
     (.dshPlugins | contains("sync-dsh-plugin.sh") and contains("tui") and contains("@deepseek-harness-tui/dsh-tui") and contains("0.18.0")) and
     ([.serviceNames[] | select(test("sing[-_.]?box"; "i"))] | length == 0) and
     (.brews | index("sing-box") == null) and

@@ -786,6 +786,14 @@
     "commands": ["direnv"]
   },
   {
+    "id": "mise",
+    "name": "mise",
+    "group": "shared",
+    "type": "CLI",
+    "manager": "Home Manager",
+    "commands": ["mise"]
+  },
+  {
     "id": "zsh",
     "name": "Zsh",
     "group": "shared",
