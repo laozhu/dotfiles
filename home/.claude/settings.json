@@ -1,6 +1,7 @@
 {
   "autoMemoryEnabled": false,
   "theme": "dark-ansi",
+  "tui": "fullscreen",
   "permissions": {
     "allow": ["Bash(docker *)"]
   },
