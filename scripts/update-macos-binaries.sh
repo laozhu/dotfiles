@@ -14,6 +14,7 @@ versions="$(DOTFILES_BINARY_FLAKE="path:$repo_dir" nix eval --json --impure --ex
   in {
     pnpm = atLeast "12.9.1" pkgs.pnpm.version;
     proto = pkgs.proto.version;
+    mise = atLeast "2026.12.18" pkgs.mise.version;
     uv = atLeast "0.12.23" pkgs.uv.version;
     sing-box = atLeast "1.14.2" pkgs.sing-box.version;
     herdr = agents.herdr.version;
@@ -27,7 +28,7 @@ ccline_release="$(gh api repos/Haleclipse/CCometixLine/releases/latest)"
 ccline_version="$(jq -er 'select(.draft == false and .prerelease == false) | .tag_name | select(test("^v[0-9]+\\.[0-9]+\\.[0-9]+$")) | ltrimstr("v")' <<<"$ccline_release")"
 versions="$(jq --arg version "$ccline_version" '. + {ccometixline: $version}' <<<"$versions")"
 result='{}'
-for name in pnpm proto uv sing-box herdr kimi-code pi ccometixline; do
+for name in pnpm proto mise uv sing-box herdr kimi-code pi ccometixline; do
   version="$(jq -er --arg name "$name" '.[$name]' <<<"$versions")"
   case "$name" in
     ccometixline)
@@ -44,6 +45,11 @@ for name in pnpm proto uv sing-box herdr kimi-code pi ccometixline; do
       repo=moonrepo/proto
       tag="v$version"
       asset=proto_cli-aarch64-apple-darwin.tar.xz
+      ;;
+    mise)
+      repo=jdx/mise
+      tag="v$version"
+      asset="mise-v$version-macos-arm64.tar.xz"
       ;;
     uv)
       repo=astral-sh/uv

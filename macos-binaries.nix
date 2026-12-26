@@ -98,6 +98,7 @@ in
 {
   pnpm = package "pnpm" "pnpm" "tar";
   proto = package "proto" "proto" "tar.xz";
+  mise = package "mise" "mise" "tar.xz";
   uv = package "uv" "uv" "tar";
   sing-box = package "sing-box" "sing-box" "tar";
   herdr = package "herdr" "herdr" "raw";

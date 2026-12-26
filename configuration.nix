@@ -33,6 +33,7 @@ in
       {
         inherit (binaries)
           ccometixline
+          mise
           pnpm
           proto
           uv
