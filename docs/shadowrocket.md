@@ -84,7 +84,7 @@ Apple Silicon Mac 可从 Mac App Store 安装同一 Apple ID 已购买的 Shadow
 - AI 服务的 DNS 不单独走新加坡：命中代理规则的域名由代理出口解析，效果相近。
 - 不使用 FakeIP；直连 DNS 使用阿里 DoH。
 - 节点主机名使用公网 DNS 解析，而不是 hosts 映射。
-- OpenAI、Claude 和 GFWList 使用 MetaCubeX 的 classical 文本列表，与 sing-box 的 `.srs`
+- OpenAI、Claude、GFWList 和 Google 使用 MetaCubeX 的 classical 文本列表，与 sing-box 的 `.srs`
   来自同一数据；OpenAI 列表含一条 DOMAIN-REGEX，Shadowrocket 是否支持尚未验证。
 - 规则列表下载由 Shadowrocket 决定出口，不像 sing-box 固定走 us-hy2。
 - HY2 的上下行带宽提示不在分享链接中。

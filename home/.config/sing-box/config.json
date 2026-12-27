@@ -78,7 +78,7 @@
         "server": "singapore-dns"
       },
       {
-        "rule_set": ["custom-proxy", "gfwlist", "google-meet"],
+        "rule_set": ["custom-proxy", "gfwlist", "google", "google-meet"],
         "server": "proxy-dns"
       },
       {
@@ -310,6 +310,10 @@
         "outbound": "🚀 proxy"
       },
       {
+        "rule_set": "google",
+        "outbound": "🚀 proxy"
+      },
+      {
         "port": [22, 54322],
         "outbound": "🚀 proxy"
       }
@@ -427,6 +431,14 @@
         "tag": "gfwlist",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/gfw.srs",
+        "update_interval": "24h",
+        "http_client": "rule-set-download"
+      },
+      {
+        "type": "remote",
+        "tag": "google",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google.srs",
         "update_interval": "24h",
         "http_client": "rule-set-download"
       },

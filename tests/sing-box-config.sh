@@ -37,6 +37,17 @@ jq -e '
   )
 ' "$config" >/dev/null
 
+# The broad Google list must not override the Singapore pin for Antigravity.
+jq -e '
+  def position($tag): map(.rule_set? // empty | if type == "array" then . else [.] end |
+    index($tag) != null) | index(true);
+  ([.route.rules[] | select(.rule_set == "google") | .outbound] == ["🚀 proxy"]) and
+  ([.dns.rules[] | select(.rule_set | type == "array" and index("google") != null) |
+    .server] == ["proxy-dns"]) and
+  ([.route.rules, .dns.rules] |
+    all(position("antigravity.google") < position("google")))
+' "$config" >/dev/null
+
 # DNS and rule-set references must resolve, including the shared download client.
 jq -e '
   [.dns.servers[].tag] as $dns |
