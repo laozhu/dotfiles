@@ -19,6 +19,7 @@
   Unless the project names them its own way, name the branch `<type>/GH-<n>-<short-name>`
   (type: feature, fix, refactor, docs, test, chore or prototype; leave out `GH-<n>-` without
   an Issue) and the worktree directory the same, with `-` in place of `/`.
+- Shell commands must work in zsh on macOS.
 - Keep heavy work light and avoid overlapping it across sessions. Prefer targeted tests,
   lint and typecheck of changed files over whole-project runs. At the end, run the project's
   affected checks once, or the full suite if it has none; leave the full run after a merge
