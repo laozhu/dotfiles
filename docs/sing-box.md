@@ -82,13 +82,13 @@ SH
 
 以下行为来自仓库模板，运行时以导入 SFM 的那份配置为准：
 
-| 流量                                                                                                 | 去向                                                  |
-| ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| 私网 IP、代理服务器自身、未匹配其他规则的流量                                                        | 直连                                                  |
-| 公网 SSH 端口（22、54322）                                                                           | `🚀 proxy` 选择的出口                                 |
-| GitHub、Nix 缓存、NordPass 和 Logitech 下载等 `custom-proxy` 目标，以及 GFWList、Google、Google Meet | `🚀 proxy` 选择的出口                                 |
-| Antigravity、Claude、OpenAI（Codex）、Atlassian（Jira、Confluence）                                  | `🇸🇬 singapore`，对应 DNS 也走新加坡                   |
-| 远程规则集下载                                                                                       | 经 `rule-set-download` HTTP client 固定走 `🇺🇸 us-hy2` |
+| 流量                                                                                                           | 去向                                                  |
+| -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| 私网 IP、代理服务器自身、未匹配其他规则的流量                                                                  | 直连                                                  |
+| 公网 SSH 端口（22、54322）                                                                                     | `🚀 proxy` 选择的出口                                 |
+| GitHub、Nix 缓存、NordPass、Logitech 和 OrbStack 下载等 `custom-proxy` 目标，以及 GFWList、Google、Google Meet | `🚀 proxy` 选择的出口                                 |
+| Antigravity、Claude、OpenAI（Codex）、Atlassian（Jira、Confluence）                                            | `🇸🇬 singapore`，对应 DNS 也走新加坡                   |
+| 远程规则集下载                                                                                                 | 经 `rule-set-download` HTTP client 固定走 `🇺🇸 us-hy2` |
 
 Atlassian 固定新加坡来自 2026-11-12 的 curl 测试：直连 TLS 握手平均约 1.2 秒、首字节 P90 约 3.6 秒；
 sg-hy2 首字节中位数约 0.9 秒；us-hy2 速度相近但约一半请求超时；两个 VLESS 节点与直连相近。
