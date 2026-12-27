@@ -81,7 +81,8 @@ for domain in slack-edge.com emoji.slack-edge.com a.slack-edge.com \
   s3.ap-southeast-2.amazonaws.com updates.ghub.logitechg.com \
   github.com api.github.com npass.app downloads.npass.app logi.com download01.logi.com \
   hcaptcha.com js.hcaptcha.com challenges.cloudflare.com turnstile.com \
-  stripe.com js.stripe.com monoova.com api.monoova.com registry.npmjs.org; do
+  stripe.com js.stripe.com monoova.com api.monoova.com registry.npmjs.org \
+  orbstack.dev cdn-updates.orbstack.dev; do
   result="$(sing-box rule-set match "$proxy_fixture" "$domain" 2>&1)"
   if [ -z "$result" ]; then
     echo "Proxy rule did not match $domain" >&2
@@ -95,7 +96,8 @@ for domain in cache.thalheim.io open-vsx.org openvsx.eclipsecontent.org \
   cloudfront.net.example.invalid notcloudfront.net \
   cache.thalheim.io.example.invalid notcache.thalheim.io \
   downloads.npass.app.example.invalid updates.ghub.logitechg.com.example.invalid \
-  download01.logi.com.example.invalid notnpass.app notlogitechg.com notlogi.com; do
+  download01.logi.com.example.invalid notnpass.app notlogitechg.com notlogi.com \
+  notorbstack.dev cdn-updates.orbstack.dev.example.invalid; do
   if [ -n "$(sing-box rule-set match "$proxy_fixture" "$domain" 2>&1)" ]; then
     echo "Vendor proxy rule crossed its domain boundary: $domain" >&2
     exit 1
