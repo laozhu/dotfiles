@@ -520,6 +520,15 @@
     "commands": ["gh"]
   },
   {
+    "id": "google-cloud-sdk",
+    "name": "Google Cloud CLI",
+    "group": "shared",
+    "type": "CLI",
+    "manager": "Nix",
+    "package": "google-cloud-sdk",
+    "commands": ["gcloud"]
+  },
+  {
     "id": "age",
     "name": "age",
     "group": "shared",

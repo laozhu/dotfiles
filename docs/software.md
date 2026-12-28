@@ -55,6 +55,7 @@ Homebrew Python 是明确替换系统版本的工具，因此保留。RabbitPro 
 | tig                                  | CLI       | `tig`                   | Nix                       |
 | Neovim                               | CLI       | `nvim`                  | Nix                       |
 | GitHub CLI                           | CLI       | `gh`                    | Nix                       |
+| Google Cloud CLI                     | CLI       | `gcloud`                | Nix                       |
 | age                                  | CLI       | `age`                   | Nix                       |
 | Bitwarden CLI                        | CLI       | `bw`                    | Nix                       |
 | SOPS                                 | CLI       | `sops`                  | Nix                       |
