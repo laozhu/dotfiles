@@ -218,6 +218,7 @@ bash scripts/serve-once.sh FILE
 - [多 GitHub 账号自动切换](docs/github-identities.md)：按目录选择 Git、SSH、GitHub CLI 身份及提交签名。
 - [sing-box 与 SFM](docs/sing-box.md)：配置发布、导入、分流与故障恢复。
 - [Shadowrocket](docs/shadowrocket.md)：iPhone 上使用同一套节点和分流规则，扫码导入。
+- [Gemini Notebook 接口登录](docs/gemini-notebook.md)：用个人 Google 账号登录 notebook 接口的手动步骤。
 
 官方文档与上游说明：
 
